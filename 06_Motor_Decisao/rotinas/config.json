@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "descricao": "Rotinas autônomas do Zaedro (Fase 8). Determinísticas primeiro; as de linguagem rodam só com o Claude (decisão 2 do relatório) e com o MCP brain em modo somente leitura. Custos em US$ estimados pelo próprio claude -p (na assinatura eles medem uso, não cobrança).",
+  "orcamento_diario_usd": 1.0,
+  "modelo_llm": "sonnet",
+  "telegram": {"token_env": "ZAEDRO_TELEGRAM_TOKEN", "chat_env": "ZAEDRO_TELEGRAM_CHAT_ID"},
+  "rotinas": {
+    "sync_dashboard": {
+      "tipo": "deterministica", "agenda": {"diaria": "06:30"}, "timeout_s": 300, "janela_esperada_h": 26,
+      "acoes": ["regenerar_derivados", "escrever_runs", "commit"],
+      "descricao": "Dashboard, comunidades e Canvas regenerados a partir das notas."
+    },
+    "retreino": {
+      "tipo": "deterministica", "agenda": {"diaria": "06:40"}, "timeout_s": 300, "janela_esperada_h": 26,
+      "acoes": ["escrever_runs", "notificar", "commit"],
+      "descricao": "Estado do motor: Thompson Sampling com < 30 rótulos, L2 + Platt a partir de 30; avisa quando o motor troca."
+    },
+    "indice": {
+      "tipo": "deterministica", "agenda": {"diaria": "06:45"}, "timeout_s": 300, "janela_esperada_h": 26,
+      "acoes": ["regenerar_derivados", "escrever_runs", "commit"],
+      "descricao": "Índice FTS5 reconstruído quando a assinatura do cofre muda."
+    },
+    "saude": {
+      "tipo": "deterministica", "agenda": {"a_cada_horas": 6}, "timeout_s": 120, "janela_esperada_h": 8,
+      "acoes": ["escrever_runs", "notificar", "commit"],
+      "descricao": "Alarme de 'nenhuma execução bem-sucedida' na janela esperada e de execuções com erro."
+    },
+    "briefing_diario": {
+      "tipo": "llm", "agenda": {"diaria": "07:00"}, "timeout_s": 600, "janela_esperada_h": 26, "orcamento_usd": 0.30,
+      "acoes": ["escrever_runs", "notificar", "commit"],
+      "descricao": "Fatos do dia montados em Python e resumidos pelo Claude com saída validada por schema."
+    },
+    "consolidacao_memoria": {
+      "tipo": "llm", "agenda": {"semanal": "SUN 03:00"}, "timeout_s": 900, "janela_esperada_h": 170, "orcamento_usd": 0.50,
+      "usar_llm": true,
+      "acoes": ["regenerar_derivados", "escrever_runs", "escrever_inbox", "notificar", "commit"],
+      "descricao": "'Sono': detecta problemas no cofre, aplica só o derivado e manda o resto para a Inbox."
+    },
+    "resumo_diario": {
+      "tipo": "deterministica", "agenda": {"diaria": "21:00"}, "timeout_s": 120, "janela_esperada_h": 26,
+      "acoes": ["notificar", "escrever_runs", "commit"],
+      "descricao": "Resumo diário das notificações por Telegram (alertas saem na hora)."
+    }
+  }
+}

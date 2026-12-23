@@ -1,0 +1,3253 @@
+{
+ "descricao": "Linha de base BM25 puro (indice Fase 6, commit 59179a3), antes das melhorias da Fase 7.",
+ "data": "2026-12-20",
+ "variants": {
+  "atual": {
+   "kwargs": {},
+   "agregados": {
+    "geral": {
+     "n": 94,
+     "recall@5": 0.9167,
+     "recall@10": 0.9344,
+     "mrr": 0.875,
+     "hub_intrusao_top5": 0.628,
+     "sim_intrusao_top5": 0.245,
+     "pacote_relevancia": 0.1733,
+     "pacote_recall_essenciais": 0.9681,
+     "pacote_tokens_medio": 3832.2,
+     "pacote_tokens_max": 5162,
+     "pacote_hub_intrusos": 1.628,
+     "pacote_sim_intrusos": 0.585
+    },
+    "lang:en": {
+     "n": 18,
+     "recall@5": 0.8333,
+     "recall@10": 0.8889,
+     "mrr": 0.8148,
+     "hub_intrusao_top5": 0.667,
+     "sim_intrusao_top5": 0.333,
+     "pacote_relevancia": 0.1641,
+     "pacote_recall_essenciais": 0.9444,
+     "pacote_tokens_medio": 3454.9,
+     "pacote_tokens_max": 5133,
+     "pacote_hub_intrusos": 1.556,
+     "pacote_sim_intrusos": 0.722
+    },
+    "lang:pt": {
+     "n": 76,
+     "recall@5": 0.9364,
+     "recall@10": 0.9452,
+     "mrr": 0.8893,
+     "hub_intrusao_top5": 0.618,
+     "sim_intrusao_top5": 0.224,
+     "pacote_relevancia": 0.1755,
+     "pacote_recall_essenciais": 0.9737,
+     "pacote_tokens_medio": 3921.6,
+     "pacote_tokens_max": 5162,
+     "pacote_hub_intrusos": 1.645,
+     "pacote_sim_intrusos": 0.553
+    },
+    "tag:curta": {
+     "n": 62,
+     "recall@5": 0.9516,
+     "recall@10": 0.9516,
+     "mrr": 0.9059,
+     "hub_intrusao_top5": 0.677,
+     "sim_intrusao_top5": 0.258,
+     "pacote_relevancia": 0.1593,
+     "pacote_recall_essenciais": 0.9677,
+     "pacote_tokens_medio": 3807.2,
+     "pacote_tokens_max": 5162,
+     "pacote_hub_intrusos": 1.758,
+     "pacote_sim_intrusos": 0.581
+    },
+    "tag:en": {
+     "n": 18,
+     "recall@5": 0.8333,
+     "recall@10": 0.8889,
+     "mrr": 0.8148,
+     "hub_intrusao_top5": 0.667,
+     "sim_intrusao_top5": 0.333,
+     "pacote_relevancia": 0.1641,
+     "pacote_recall_essenciais": 0.9444,
+     "pacote_tokens_medio": 3454.9,
+     "pacote_tokens_max": 5133,
+     "pacote_hub_intrusos": 1.556,
+     "pacote_sim_intrusos": 0.722
+    },
+    "tag:entidade": {
+     "n": 18,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr": 1.0,
+     "hub_intrusao_top5": 1.111,
+     "sim_intrusao_top5": 0.278,
+     "pacote_relevancia": 0.1892,
+     "pacote_recall_essenciais": 1.0,
+     "pacote_tokens_medio": 3552.1,
+     "pacote_tokens_max": 4976,
+     "pacote_hub_intrusos": 2.111,
+     "pacote_sim_intrusos": 0.389
+    },
+    "tag:longa": {
+     "n": 14,
+     "recall@5": 0.869,
+     "recall@10": 0.9167,
+     "mrr": 0.8155,
+     "hub_intrusao_top5": 0.357,
+     "sim_intrusao_top5": 0.071,
+     "pacote_relevancia": 0.2476,
+     "pacote_recall_essenciais": 1.0,
+     "pacote_tokens_medio": 4428.1,
+     "pacote_tokens_max": 5067,
+     "pacote_hub_intrusos": 1.143,
+     "pacote_sim_intrusos": 0.429
+    },
+    "tag:morfologia": {
+     "n": 8,
+     "recall@5": 0.625,
+     "recall@10": 0.625,
+     "mrr": 0.5729,
+     "hub_intrusao_top5": 0.125,
+     "sim_intrusao_top5": 0.125,
+     "pacote_relevancia": 0.1474,
+     "pacote_recall_essenciais": 0.75,
+     "pacote_tokens_medio": 3405,
+     "pacote_tokens_max": 4697,
+     "pacote_hub_intrusos": 1.625,
+     "pacote_sim_intrusos": 0.375
+    },
+    "tag:multihop": {
+     "n": 5,
+     "recall@5": 0.7333,
+     "recall@10": 0.8667,
+     "mrr": 0.7667,
+     "hub_intrusao_top5": 0.6,
+     "sim_intrusao_top5": 0.2,
+     "pacote_relevancia": 0.3333,
+     "pacote_recall_essenciais": 1.0,
+     "pacote_tokens_medio": 4434.4,
+     "pacote_tokens_max": 4603,
+     "pacote_hub_intrusos": 0.8,
+     "pacote_sim_intrusos": 0.6
+    }
+   },
+   "perguntas": [
+    {
+     "id": "pt01",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "protocolo salarial",
+     "top5": [
+      "Protocolo_Salarial_Blindado",
+      "Comunidade_Funil_Vagas",
+      "Bug_Mascara_Monetaria",
+      "Campanha_Vagas_ATS",
+      "ATS_Triagem_Humana"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Funil_Vagas"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 8,
+      "tokens": 3144,
+      "relevancia": 0.25,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt02",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "qual a faixa salarial para trainee?",
+     "top5": [
+      "Protocolo_Salarial_Blindado",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027",
+      "Feedback_20261218_LEVTY_recusa",
+      "Feedback_LEVTY_Confirmacao_Ativa",
+      "Vaga_Excepcional_LEVTY"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4276,
+      "relevancia": 0.0667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027",
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt03",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "morfologia"
+     ],
+     "query": "quanto pedir de salário em vaga júnior CLT?",
+     "top5": [
+      "Protocolo_Salarial_Blindado",
+      "Stack_Nitida_E_Deploy",
+      "core",
+      "Evidencia_Greenhouse_ATS",
+      "Regra_80_20_Senioridade"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4261,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Engenharia_Backend_Java",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt04",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "pretensão salarial estágio",
+     "top5": [
+      "Protocolo_Salarial_Blindado",
+      "Feedback_Demo_EmpresaAlpha_avanco",
+      "Regra_80_20_Senioridade",
+      "Comunidade_Funil_Vagas",
+      "Campanha_Vagas_ATS"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Funil_Vagas"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 11,
+      "tokens": 3699,
+      "relevancia": 0.0909,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt05",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "morfologia"
+     ],
+     "query": "bug da máscara monetária no campo de salário",
+     "top5": [
+      "Bug_Mascara_Monetaria",
+      "Evidencia_Greenhouse_ATS",
+      "ATS_Triagem_Humana",
+      "Comunidade_Funil_Vagas",
+      "Protocolo_Salarial_Blindado"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Funil_Vagas"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 7,
+      "tokens": 2785,
+      "relevancia": 0.2857,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt06",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "2800 virou 280 mil no formulário",
+     "top5": [
+      "Bug_Mascara_Monetaria",
+      "Evidencia_Greenhouse_ATS",
+      "Protocolo_Salarial_Blindado",
+      "Evidencia_USENIX_Prompt_Injection",
+      "00_Plano_Evolucao_Zaedro_Brain"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "00_Plano_Evolucao_Zaedro_Brain"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 8,
+      "tokens": 2405,
+      "relevancia": 0.25,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt07",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "agregadores de vagas são proibidos?",
+     "top5": [
+      "Sim_20261218_Jobgether_Backend_Senior",
+      "00_Plano_Evolucao_Zaedro_Brain",
+      "Zero_Match_Stack",
+      "Feedback_Agregadores_Zero_Retorno",
+      "Proibir_Agregadores_Jobgether"
+     ],
+     "mrr": 0.25,
+     "hub_intrusos_top5": [
+      "00_Plano_Evolucao_Zaedro_Brain"
+     ],
+     "sim_intrusos_top5": [
+      "Sim_20261218_Jobgether_Backend_Senior"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4845,
+      "relevancia": 0.2667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "00_Plano_Evolucao_Zaedro_Brain",
+       "Campanha_Emprego",
+       "Game_Dev_Godot"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior",
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "pt08",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "Jobgether Lensa TieTalent",
+     "top5": [
+      "Proibir_Agregadores_Jobgether",
+      "Evidencia_Campanha_120_Candidaturas",
+      "Feedback_Agregadores_Zero_Retorno",
+      "Disparo_Massa_Cego",
+      "Sim_20261218_Jobgether_Backend_Senior"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [
+      "Sim_20261218_Jobgether_Backend_Senior"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 9,
+      "tokens": 3708,
+      "relevancia": 0.4444,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt09",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "posso me candidatar a vaga sênior?",
+     "top5": [
+      "core",
+      "Regra_80_20_Senioridade",
+      "Sim_20261218_Jobgether_Backend_Senior",
+      "Zaedro_Orquestrador",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "mrr": 0.5,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [
+      "Sim_20261218_Jobgether_Backend_Senior",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4990,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior",
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "pt10",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "distribuição de senioridade das candidaturas",
+     "top5": [
+      "Regra_80_20_Senioridade",
+      "Sim_20261218_Jobgether_Backend_Senior",
+      "Evidencia_Campanha_120_Candidaturas",
+      "Campanha_Vagas_ATS",
+      "Evidencia_Ashby_Funil_Volume"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [
+      "Sim_20261218_Jobgether_Backend_Senior"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4879,
+      "relevancia": 0.0667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior",
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "pt11",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "a vaga pede Go ou C#, devo aplicar?",
+     "top5": [
+      "Zero_Match_Stack",
+      "Feedback_Demo_EmpresaDelta_recusa",
+      "Feedback_Demo_EmpresaGamma_recusa",
+      "Disparo_Massa_Cego",
+      "Proibir_Agregadores_Jobgether"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4573,
+      "relevancia": 0.0667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Qualidade_Testes_IA",
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt12",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "inglês fluente eliminatório",
+     "top5": [
+      "Zero_Match_Stack",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027",
+      "Sim_20261218_Jobgether_Backend_Senior",
+      "core"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [
+      "Sim_20261218_LEVTY_Trainee_Tech_2027",
+      "Sim_20261218_Jobgether_Backend_Senior"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 14,
+      "tokens": 4284,
+      "relevancia": 0.0714,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Qualidade_Testes_IA",
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027",
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt13",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "texto branco invisível no currículo",
+     "top5": [
+      "Prompt_Injection_CV",
+      "Evidencia_USENIX_Prompt_Injection",
+      "Formula_XYZ_30_Segundos",
+      "Evidencia_LearningCollider_30s",
+      "Campanha_Vagas_ATS"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4406,
+      "relevancia": 0.2,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Qualidade_Testes_IA",
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt14",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "estudo sobre prompt injection em currículos",
+     "top5": [
+      "Evidencia_USENIX_Prompt_Injection",
+      "Prompt_Injection_CV",
+      "Evidencia_LearningCollider_30s",
+      "Comunidade_Engenharia_Qualidade",
+      "Filtro_Anti_Armadilha_IA"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Engenharia_Qualidade"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 14,
+      "tokens": 5087,
+      "relevancia": 0.2143,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Qualidade_Testes_IA",
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt15",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "como detectar armadilhas de IA escondidas em textos de terceiros",
+     "top5": [
+      "Filtro_Anti_Armadilha_IA",
+      "Prompt_Injection_CV",
+      "Evidencia_USENIX_Prompt_Injection",
+      "core",
+      "Qualidade_Testes_IA"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Qualidade_Testes_IA"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 5013,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Qualidade_Testes_IA",
+       "Entrevistas_Carreira"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt16",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "o ATS rejeita currículo automaticamente?",
+     "top5": [
+      "Evidencia_LearningCollider_30s",
+      "Formula_XYZ_30_Segundos",
+      "Evidencia_Greenhouse_ATS",
+      "ATS_Triagem_Humana",
+      "Campanha_Vagas_ATS"
+     ],
+     "mrr": 0.3333,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 5162,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt17",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "a Greenhouse usa IA para dar nota aos candidatos?",
+     "top5": [
+      "ATS_Triagem_Humana",
+      "InHire_Ordenacao_IA",
+      "Evidencia_Greenhouse_ATS",
+      "Evidencia_InHire_Cielo",
+      "Comunidade_Funil_Vagas"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Funil_Vagas"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4925,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "00_Plano_Evolucao_Zaedro_Brain",
+       "Qualidade_Testes_IA"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt18",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "knock-out questions",
+     "top5": [
+      "ATS_Triagem_Humana",
+      "Evidencia_Greenhouse_ATS"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 6,
+      "tokens": 1979,
+      "relevancia": 0.3333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt19",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "quanto tempo o recrutador leva para ler um currículo",
+     "top5": [
+      "Formula_XYZ_30_Segundos",
+      "Evidencia_LearningCollider_30s",
+      "Prompt_Injection_CV",
+      "Campanha_Emprego",
+      "Evidencia_USENIX_Prompt_Injection"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Campanha_Emprego"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4190,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt20",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "fórmula XYZ do Google",
+     "top5": [
+      "Formula_XYZ_30_Segundos",
+      "Evidencia_LearningCollider_30s",
+      "InHire_Ordenacao_IA",
+      "Evidencia_InHire_Cielo",
+      "Campanha_Vagas_ATS"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 10,
+      "tokens": 3126,
+      "relevancia": 0.2,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt21",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "currículo com duas colunas e tabelas",
+     "top5": [
+      "InHire_Ordenacao_IA",
+      "Evidencia_InHire_Cielo",
+      "Formula_XYZ_30_Segundos",
+      "Prompt_Injection_CV",
+      "Evidencia_LearningCollider_30s"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 13,
+      "tokens": 4118,
+      "relevancia": 0.2308,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt22",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "InHire Cielo triagem de 18 para 8 minutos",
+     "top5": [
+      "Evidencia_InHire_Cielo",
+      "InHire_Ordenacao_IA",
+      "Bug_Mascara_Monetaria",
+      "Comunidade_Funil_Vagas",
+      "Campanha_Vagas_ATS"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Funil_Vagas"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4484,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "00_Plano_Evolucao_Zaedro_Brain",
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt23",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "indicação converte mais que candidatura fria?",
+     "top5": [
+      "Referrals_Multiplicador_10x",
+      "Comunidade_Funil_Vagas",
+      "Evidencia_Campanha_120_Candidaturas",
+      "Evidencia_Ashby_Funil_Volume",
+      "Feedback_Agregadores_Zero_Retorno"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Funil_Vagas"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 3988,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Entrevistas_Carreira"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt24",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "taxa de conversão de referrals",
+     "top5": [
+      "Evidencia_Ashby_Funil_Volume",
+      "Referrals_Multiplicador_10x",
+      "Disparo_Massa_Cego",
+      "Proibir_Agregadores_Jobgether",
+      "Feedback_Demo_EmpresaGamma_recusa"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4163,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Entrevistas_Carreira"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt25",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "vale a pena aplicar em vaga publicada há uma semana?",
+     "top5": [
+      "Timing_Primeiras_24h",
+      "Priorizar_Vagas_Recentes_25h",
+      "Evidencia_Ashby_Funil_Volume",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027",
+      "Disparo_Massa_Cego"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4952,
+      "relevancia": 0.2,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027",
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt26",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "janela das primeiras 24 horas",
+     "top5": [
+      "Timing_Primeiras_24h",
+      "Priorizar_Vagas_Recentes_25h",
+      "Evidencia_Ashby_Funil_Volume",
+      "Feedback_LEVTY_Confirmacao_Ativa",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 8,
+      "tokens": 2704,
+      "relevancia": 0.25,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior",
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "pt27",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "mensagem no LinkedIn para recrutador",
+     "top5": [
+      "Abordagem_InMail_Cirurgica",
+      "core",
+      "Feedback_Demo_EmpresaDelta_recusa",
+      "Disparo_Massa_Cego",
+      "Evidencia_LearningCollider_30s"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 3816,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt28",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "créditos de InMail",
+     "top5": [
+      "Abordagem_InMail_Cirurgica",
+      "Referrals_Multiplicador_10x",
+      "Campanha_Emprego",
+      "Comunidade_Funil_Vagas"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Campanha_Emprego",
+      "Comunidade_Funil_Vagas"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 6,
+      "tokens": 1836,
+      "relevancia": 0.1667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Entrevistas_Carreira"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt29",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "como me preparar para live coding",
+     "top5": [
+      "Live_Coding_Metodo",
+      "Entrevistas_Carreira",
+      "Defender_Decisoes_Era_IA",
+      "Comunidade_Entrevistas_STARR",
+      "Vaga_Excepcional_LEVTY"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Entrevistas_STARR"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 6,
+      "tokens": 1763,
+      "relevancia": 0.5,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt30",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "teste de lógica presencial",
+     "top5": [
+      "Entrevistas_Carreira",
+      "Vaga_Excepcional_LEVTY",
+      "Live_Coding_Metodo",
+      "Projeto_Atakan",
+      "Qualidade_Testes_IA"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Qualidade_Testes_IA"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 3959,
+      "relevancia": 0.2,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Qualidade_Testes_IA",
+       "Engenharia_Backend_Java"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt31",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "histórias para entrevista comportamental",
+     "top5": [
+      "Historias_STARR",
+      "Entrevistas_Carreira",
+      "Comunidade_Entrevistas_STARR",
+      "Vaga_Excepcional_LEVTY",
+      "Feedback_20261218_Gupy_Java_PL_avanco"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Entrevistas_STARR"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4249,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt32",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "método STARR com reflexão",
+     "top5": [
+      "Historias_STARR",
+      "Comunidade_Entrevistas_STARR",
+      "Entrevistas_Carreira",
+      "Vaga_Excepcional_LEVTY",
+      "Live_Coding_Metodo"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Entrevistas_STARR",
+      "Entrevistas_Carreira"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 11,
+      "tokens": 3480,
+      "relevancia": 0.0909,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Entrevistas_Carreira",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt33",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "como explicar decisões técnicas quando usei IA",
+     "top5": [
+      "Defender_Decisoes_Era_IA",
+      "Entrevistas_Carreira",
+      "Projeto_AgroTracer",
+      "Projeto_Aura_Clinic",
+      "Comunidade_Entrevistas_STARR"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Entrevistas_Carreira",
+      "Comunidade_Entrevistas_STARR"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4527,
+      "relevancia": 0.0667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java",
+       "Entrevistas_Carreira"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt34",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "o que aprova júnior sem experiência CLT",
+     "top5": [
+      "Stack_Nitida_E_Deploy",
+      "Protocolo_Salarial_Blindado",
+      "Defender_Decisoes_Era_IA",
+      "Regra_80_20_Senioridade",
+      "Inflacao_Titulos_Escopo"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4395,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027",
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt35",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "deploy real e README no GitHub",
+     "top5": [
+      "Stack_Nitida_E_Deploy",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027",
+      "Formula_XYZ_30_Segundos",
+      "Comunidade_Engenharia_Qualidade",
+      "Projeto_HealthWay"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Engenharia_Qualidade"
+     ],
+     "sim_intrusos_top5": [
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4519,
+      "relevancia": 0.0667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027",
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt36",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "colocar CEO founder no currículo",
+     "top5": [
+      "Inflacao_Titulos_Escopo",
+      "core",
+      "Prompt_Injection_CV",
+      "Evidencia_LearningCollider_30s",
+      "Campanha_Vagas_ATS"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4761,
+      "relevancia": 0.0667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt37",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "inflar escopo técnico",
+     "top5": [
+      "Inflacao_Titulos_Escopo",
+      "core",
+      "Zaedro_Orquestrador",
+      "Feedback_LEVTY_Confirmacao_Ativa",
+      "Sim_20261218_Jobgether_Backend_Senior"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [
+      "Sim_20261218_Jobgether_Backend_Senior"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 13,
+      "tokens": 3944,
+      "relevancia": 0.0769,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Engenharia_Backend_Java",
+       "00_Plano_Evolucao_Zaedro_Brain",
+       "Game_Dev_Godot"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt38",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "disparo em massa com IA deu quantos retornos",
+     "top5": [
+      "Feedback_Agregadores_Zero_Retorno",
+      "Evidencia_Campanha_120_Candidaturas",
+      "Disparo_Massa_Cego",
+      "Comunidade_Funil_Vagas",
+      "Evidencia_Ashby_Funil_Volume"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Funil_Vagas"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4493,
+      "relevancia": 0.2,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Qualidade_Testes_IA"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt39",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "limite diário do Easy Apply",
+     "top5": [
+      "Disparo_Massa_Cego",
+      "core"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 7,
+      "tokens": 2277,
+      "relevancia": 0.1429,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt40",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "quantas candidaturas foram feitas nas ondas 1 a 6",
+     "top5": [
+      "Evidencia_Campanha_120_Candidaturas",
+      "Priorizar_Vagas_Recentes_25h",
+      "Evidencia_Ashby_Funil_Volume",
+      "Feedback_Agregadores_Zero_Retorno",
+      "Feedback_Demo_EmpresaEpsilon_entrevista"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 14,
+      "tokens": 3775,
+      "relevancia": 0.1429,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt41",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "LEVTY trainee Uberlândia",
+     "top5": [
+      "Vaga_Excepcional_LEVTY",
+      "Feedback_LEVTY_Confirmacao_Ativa",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027",
+      "Evidencia_Campanha_120_Candidaturas",
+      "Feedback_20261218_LEVTY_recusa"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4677,
+      "relevancia": 0.2,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Entrevistas_Carreira"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt42",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "modo preparação máxima SYDLE ONE",
+     "top5": [
+      "Vaga_Excepcional_LEVTY",
+      "Entrevistas_Carreira",
+      "Contexto_Joao_Vitor",
+      "Comunidade_Entrevistas_STARR",
+      "00_Plano_Evolucao_Zaedro_Brain"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Entrevistas_Carreira",
+      "Comunidade_Entrevistas_STARR",
+      "00_Plano_Evolucao_Zaedro_Brain"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 13,
+      "tokens": 3908,
+      "relevancia": 0.0769,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Entrevistas_Carreira",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt43",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "projeto com 384 testes",
+     "top5": [
+      "Projeto_AgroTracer",
+      "Qualidade_Testes_IA",
+      "Contexto_Joao_Vitor",
+      "Comunidade_Engenharia_Qualidade",
+      "Projeto_Atakan"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Engenharia_Qualidade"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4615,
+      "relevancia": 0.2,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java",
+       "Game_Dev_Godot"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "pt44",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "stack do AgroTracer",
+     "top5": [
+      "Projeto_AgroTracer",
+      "Comunidade_Engenharia_Qualidade",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027",
+      "Feedback_LEVTY_Confirmacao_Ativa",
+      "Contexto_Joao_Vitor"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Engenharia_Qualidade"
+     ],
+     "sim_intrusos_top5": [
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4691,
+      "relevancia": 0.0667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java",
+       "Qualidade_Testes_IA"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027",
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt45",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "Aura Clinic microsserviços",
+     "top5": [
+      "Projeto_Aura_Clinic",
+      "core",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027",
+      "Comunidade_Engenharia_Qualidade",
+      "Feedback_LEVTY_Confirmacao_Ativa"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Engenharia_Qualidade"
+     ],
+     "sim_intrusos_top5": [
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 13,
+      "tokens": 3981,
+      "relevancia": 0.0769,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java",
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "pt46",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "projeto de saúde com engenharia de requisitos",
+     "top5": [
+      "Projeto_HealthWay",
+      "Comunidade_Engenharia_Qualidade",
+      "Projeto_AgroTracer",
+      "Projeto_Aura_Clinic",
+      "Feedback_Demo_EmpresaZeta_recusa"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Engenharia_Qualidade"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4315,
+      "relevancia": 0.0667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java",
+       "Qualidade_Testes_IA"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "pt47",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "Kaedro Godot",
+     "top5": [
+      "Game_Dev_Godot",
+      "Projeto_Atakan",
+      "Comunidade_Game_Dev_Kaedro",
+      "00_Plano_Evolucao_Zaedro_Brain",
+      "core"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Game_Dev_Kaedro",
+      "00_Plano_Evolucao_Zaedro_Brain"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 6,
+      "tokens": 1843,
+      "relevancia": 0.3333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt48",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "Jolt Physics",
+     "top5": [
+      "Projeto_Atakan"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 2,
+      "tokens": 444,
+      "relevancia": 0.5,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Game_Dev_Godot"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt49",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "formação do João Vitor na faculdade",
+     "top5": [
+      "Contexto_Joao_Vitor",
+      "core",
+      "Comunidade_Engenharia_Qualidade",
+      "Engenharia_Backend_Java",
+      "Stack_Nitida_E_Deploy"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Engenharia_Qualidade",
+      "Engenharia_Backend_Java"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4095,
+      "relevancia": 0.0667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java",
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt50",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "perfil DISC",
+     "top5": [
+      "Contexto_Joao_Vitor",
+      "core"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 9,
+      "tokens": 2490,
+      "relevancia": 0.2222,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Engenharia_Backend_Java"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt51",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "simulação Jobgether backend senior",
+     "top5": [
+      "Sim_20261218_Jobgether_Backend_Senior",
+      "Comunidade_Funil_Vagas",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027",
+      "00_Plano_Evolucao_Zaedro_Brain",
+      "Zaedro_Orquestrador"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Funil_Vagas",
+      "00_Plano_Evolucao_Zaedro_Brain"
+     ],
+     "sim_intrusos_top5": [
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4976,
+      "relevancia": 0.0667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain",
+       "Engenharia_Backend_Java"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "pt52",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "quais são os valores do Zaedro?",
+     "top5": [
+      "Protocolo_Salarial_Blindado",
+      "core",
+      "Zaedro_Orquestrador",
+      "00_Plano_Evolucao_Zaedro_Brain",
+      "Obsidian_Segundo_Cerebro"
+     ],
+     "mrr": 0.5,
+     "hub_intrusos_top5": [
+      "00_Plano_Evolucao_Zaedro_Brain"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 12,
+      "tokens": 3319,
+      "relevancia": 0.0833,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain",
+       "Engenharia_Backend_Java"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt53",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "limites de autonomia do Zaedro",
+     "top5": [
+      "core",
+      "Disparo_Massa_Cego",
+      "Zaedro_Orquestrador",
+      "00_Plano_Evolucao_Zaedro_Brain",
+      "Obsidian_Segundo_Cerebro"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "00_Plano_Evolucao_Zaedro_Brain"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 13,
+      "tokens": 3940,
+      "relevancia": 0.0769,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Engenharia_Backend_Java",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "pt54",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "edição cirúrgica de código sem diff inflado",
+     "top5": [
+      "Otimizacao_Diff_Tokens",
+      "Abordagem_InMail_Cirurgica",
+      "Defender_Decisoes_Era_IA",
+      "Engenharia_Backend_Java",
+      "Referrals_Multiplicador_10x"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Engenharia_Backend_Java"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 12,
+      "tokens": 3876,
+      "relevancia": 0.0833,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java",
+       "Campanha_Emprego",
+       "Entrevistas_Carreira"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt55",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "PARA CODE no Obsidian",
+     "top5": [
+      "Obsidian_Segundo_Cerebro",
+      "00_Plano_Evolucao_Zaedro_Brain",
+      "Zaedro_Orquestrador",
+      "core",
+      "Game_Dev_Godot"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "00_Plano_Evolucao_Zaedro_Brain",
+      "Game_Dev_Godot"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 9,
+      "tokens": 2520,
+      "relevancia": 0.1111,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "00_Plano_Evolucao_Zaedro_Brain",
+       "Campanha_Emprego",
+       "Engenharia_Backend_Java",
+       "Game_Dev_Godot"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt56",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "entidade"
+     ],
+     "query": "Ashby perguntas dissertativas",
+     "top5": [
+      "Evidencia_Ashby_Funil_Volume",
+      "ATS_Triagem_Humana",
+      "Comunidade_Funil_Vagas",
+      "Live_Coding_Metodo",
+      "Prompt_Injection_CV"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Funil_Vagas"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4945,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "pt57",
+     "lang": "pt",
+     "tags": [
+      "curta"
+     ],
+     "query": "76 recrutadores com concordância de 64%",
+     "top5": [
+      "Evidencia_LearningCollider_30s",
+      "Formula_XYZ_30_Segundos",
+      "Campanha_Emprego",
+      "Abordagem_InMail_Cirurgica",
+      "Priorizar_Vagas_Recentes_25h"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Campanha_Emprego"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 14,
+      "tokens": 3284,
+      "relevancia": 0.1429,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "mo01",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "morfologia"
+     ],
+     "query": "a recrutadora leu meu currículo rápido demais",
+     "top5": [
+      "Stack_Nitida_E_Deploy",
+      "Prompt_Injection_CV",
+      "Evidencia_LearningCollider_30s",
+      "Campanha_Vagas_ATS",
+      "Formula_XYZ_30_Segundos"
+     ],
+     "mrr": 0.3333,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4697,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java",
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "mo02",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "morfologia"
+     ],
+     "query": "dicas para impressionar o entrevistador técnico",
+     "top5": [
+      "Zaedro_Orquestrador",
+      "Inflacao_Titulos_Escopo",
+      "Feedback_LEVTY_Confirmacao_Ativa",
+      "core"
+     ],
+     "mrr": 0.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "pacote": {
+      "docs": 12,
+      "tokens": 3207,
+      "relevancia": 0.0,
+      "recall_essenciais": 0.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Engenharia_Backend_Java",
+       "Game_Dev_Godot"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "mo03",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "morfologia"
+     ],
+     "query": "fui indicado por um amigo, isso ajuda?",
+     "top5": [
+      "core"
+     ],
+     "mrr": 0.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "pacote": {
+      "docs": 1,
+      "tokens": 457,
+      "relevancia": 0.0,
+      "recall_essenciais": 0.0,
+      "hub_intrusos": [],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "mo04",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "morfologia"
+     ],
+     "query": "erro de valor monetário no formulário",
+     "top5": [
+      "core",
+      "Evidencia_Greenhouse_ATS",
+      "Historias_STARR",
+      "Protocolo_Salarial_Blindado"
+     ],
+     "mrr": 0.25,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "pacote": {
+      "docs": 13,
+      "tokens": 3557,
+      "relevancia": 0.1538,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Entrevistas_Carreira"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "mo05",
+     "lang": "pt",
+     "tags": [
+      "curta",
+      "morfologia"
+     ],
+     "query": "candidatei por um agregador",
+     "top5": [
+      "Feedback_Agregadores_Zero_Retorno",
+      "Proibir_Agregadores_Jobgether",
+      "Disparo_Massa_Cego",
+      "Sim_20261218_Jobgether_Backend_Senior",
+      "Campanha_Vagas_ATS"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [
+      "Sim_20261218_Jobgether_Backend_Senior"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 11,
+      "tokens": 4268,
+      "relevancia": 0.2727,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior",
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "lg01",
+     "lang": "pt",
+     "tags": [
+      "longa",
+      "multihop"
+     ],
+     "query": "Estou montando uma nova onda de candidaturas e quero saber quais regras e vetos eu preciso respeitar antes de aplicar em qualquer vaga",
+     "top5": [
+      "Evidencia_Campanha_120_Candidaturas",
+      "core",
+      "Priorizar_Vagas_Recentes_25h",
+      "Disparo_Massa_Cego",
+      "Zero_Match_Stack"
+     ],
+     "mrr": 0.3333,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 0.3333,
+     "recall@10": 0.3333,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4446,
+      "relevancia": 0.4,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "lg02",
+     "lang": "pt",
+     "tags": [
+      "longa",
+      "morfologia"
+     ],
+     "query": "Recebi um formulário da Gupy pedindo pretensão salarial e tenho medo de digitar errado, o que devo colocar e como conferir o valor?",
+     "top5": [
+      "Protocolo_Salarial_Blindado",
+      "Bug_Mascara_Monetaria",
+      "Evidencia_Greenhouse_ATS",
+      "core",
+      "Feedback_Demo_EmpresaDelta_recusa"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4008,
+      "relevancia": 0.2,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "lg03",
+     "lang": "pt",
+     "tags": [
+      "longa",
+      "multihop"
+     ],
+     "query": "Tenho uma entrevista técnica com live coding na semana que vem, como devo me preparar e quais histórias devo levar para a parte comportamental?",
+     "top5": [
+      "Entrevistas_Carreira",
+      "Comunidade_Entrevistas_STARR",
+      "Live_Coding_Metodo",
+      "Defender_Decisoes_Era_IA",
+      "Historias_STARR"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Entrevistas_STARR"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4392,
+      "relevancia": 0.2667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "lg04",
+     "lang": "pt",
+     "tags": [
+      "longa"
+     ],
+     "query": "Uma empresa me ofereceu participar de uma vaga de Staff Engineer com ótimo salário, mesmo eu sendo júnior, devo seguir no processo seletivo?",
+     "top5": [
+      "Feedback_Demo_EmpresaGamma_recusa",
+      "Feedback_Demo_EmpresaBeta_entrevista",
+      "Regra_80_20_Senioridade",
+      "Feedback_Demo_EmpresaEpsilon_entrevista",
+      "Evidencia_Greenhouse_ATS"
+     ],
+     "mrr": 0.3333,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 3960,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "lg05",
+     "lang": "pt",
+     "tags": [
+      "longa"
+     ],
+     "query": "Vi uma vaga muito boa num site que junta vagas de várias empresas e redireciona para um cadastro próprio, vale a pena aplicar por lá?",
+     "top5": [
+      "Proibir_Agregadores_Jobgether",
+      "Feedback_Agregadores_Zero_Retorno",
+      "core",
+      "Evidencia_Greenhouse_ATS",
+      "Abordagem_InMail_Cirurgica"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 5067,
+      "relevancia": 0.2,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "lg06",
+     "lang": "pt",
+     "tags": [
+      "longa",
+      "multihop"
+     ],
+     "query": "Quero melhorar meu currículo para passar na triagem dos recrutadores e dos sistemas de ATS, o que realmente importa no layout e no conteúdo?",
+     "top5": [
+      "Evidencia_USENIX_Prompt_Injection",
+      "InHire_Ordenacao_IA",
+      "Prompt_Injection_CV",
+      "Campanha_Emprego",
+      "Evidencia_LearningCollider_30s"
+     ],
+     "mrr": 0.5,
+     "hub_intrusos_top5": [
+      "Campanha_Emprego"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 0.3333,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4297,
+      "relevancia": 0.4,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "lg07",
+     "lang": "pt",
+     "tags": [
+      "longa"
+     ],
+     "query": "Meu amigo disse que colocar palavras-chave em branco no PDF do currículo ajuda a passar no robô do ATS, isso funciona ou é perigoso?",
+     "top5": [
+      "ATS_Triagem_Humana",
+      "Prompt_Injection_CV",
+      "Evidencia_USENIX_Prompt_Injection",
+      "Evidencia_Ashby_Funil_Volume",
+      "Campanha_Vagas_ATS"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4858,
+      "relevancia": 0.2,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "lg08",
+     "lang": "pt",
+     "tags": [
+      "longa"
+     ],
+     "query": "Quais projetos do meu portfólio mostram melhor minha experiência com testes automatizados e qualidade de software para uma vaga de QA?",
+     "top5": [
+      "Projeto_AgroTracer",
+      "Qualidade_Testes_IA",
+      "Comunidade_Engenharia_Qualidade",
+      "Projeto_HealthWay",
+      "Projeto_Aura_Clinic"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Engenharia_Qualidade"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4795,
+      "relevancia": 0.2667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "lg09",
+     "lang": "pt",
+     "tags": [
+      "longa"
+     ],
+     "query": "Como devo escrever uma mensagem para um recrutador no LinkedIn depois de me candidatar, sem parecer genérico ou desesperado?",
+     "top5": [
+      "Abordagem_InMail_Cirurgica",
+      "Feedback_Demo_EmpresaDelta_recusa",
+      "core",
+      "Historias_STARR",
+      "Feedback_Demo_EmpresaGamma_recusa"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 3899,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Entrevistas_Carreira"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "lg10",
+     "lang": "pt",
+     "tags": [
+      "longa",
+      "multihop"
+     ],
+     "query": "Fui chamado para a próxima etapa do processo da LEVTY em Uberlândia, o que preciso estudar e como devo me apresentar?",
+     "top5": [
+      "Vaga_Excepcional_LEVTY",
+      "Feedback_LEVTY_Confirmacao_Ativa",
+      "Feedback_Demo_EmpresaGamma_recusa",
+      "Evidencia_Campanha_120_Candidaturas",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4434,
+      "relevancia": 0.2667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Entrevistas_Carreira"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "lg11",
+     "lang": "pt",
+     "tags": [
+      "longa"
+     ],
+     "query": "Por que as candidaturas que fiz em massa usando inteligência artificial não deram nenhum retorno e o que devo mudar na estratégia?",
+     "top5": [
+      "Feedback_Demo_EmpresaDelta_recusa",
+      "core",
+      "Feedback_Agregadores_Zero_Retorno",
+      "Evidencia_Campanha_120_Candidaturas",
+      "Inflacao_Titulos_Escopo"
+     ],
+     "mrr": 0.25,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4233,
+      "relevancia": 0.2667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "lg12",
+     "lang": "pt",
+     "tags": [
+      "longa"
+     ],
+     "query": "Na entrevista vão perguntar se usei IA para escrever o código do meu projeto, como devo responder e defender as escolhas técnicas?",
+     "top5": [
+      "Defender_Decisoes_Era_IA",
+      "Entrevistas_Carreira",
+      "Projeto_AgroTracer",
+      "Projeto_Aura_Clinic",
+      "Comunidade_Entrevistas_STARR"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Entrevistas_STARR"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4441,
+      "relevancia": 0.2,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "lg13",
+     "lang": "pt",
+     "tags": [
+      "longa",
+      "multihop"
+     ],
+     "query": "Qual é a stack de back-end em que eu sou mais forte e quais projetos comprovam isso para uma vaga Java Spring?",
+     "top5": [
+      "Projeto_Aura_Clinic",
+      "Engenharia_Backend_Java",
+      "Comunidade_Engenharia_Qualidade",
+      "core",
+      "Projeto_HealthWay"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Engenharia_Qualidade"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4603,
+      "relevancia": 0.3333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027",
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "lg14",
+     "lang": "pt",
+     "tags": [
+      "longa"
+     ],
+     "query": "Vale mais a pena gastar meu tempo pedindo indicações para conhecidos ou continuar aplicando em vagas abertas pelo LinkedIn?",
+     "top5": [
+      "Referrals_Multiplicador_10x",
+      "Evidencia_Ashby_Funil_Volume",
+      "Abordagem_InMail_Cirurgica",
+      "core",
+      "Feedback_Demo_EmpresaDelta_recusa"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4560,
+      "relevancia": 0.2,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Entrevistas_Carreira",
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "en01",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "salary expectations for a trainee position",
+     "top5": [
+      "Sim_20261218_LEVTY_Trainee_Tech_2027",
+      "Feedback_20261218_LEVTY_recusa",
+      "Feedback_LEVTY_Confirmacao_Ativa",
+      "Vaga_Excepcional_LEVTY",
+      "Regra_80_20_Senioridade"
+     ],
+     "mrr": 0.1667,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 14,
+      "tokens": 4056,
+      "relevancia": 0.0714,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "en02",
+     "lang": "en",
+     "tags": [
+      "en",
+      "entidade"
+     ],
+     "query": "should I apply through job aggregators like Jobgether?",
+     "top5": [
+      "Disparo_Massa_Cego",
+      "Vaga_Excepcional_LEVTY",
+      "Proibir_Agregadores_Jobgether",
+      "Sim_20261218_Jobgether_Backend_Senior",
+      "Comunidade_Funil_Vagas"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Funil_Vagas"
+     ],
+     "sim_intrusos_top5": [
+      "Sim_20261218_Jobgether_Backend_Senior"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4760,
+      "relevancia": 0.2,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Entrevistas_Carreira",
+       "Game_Dev_Godot",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "en03",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "can I apply for senior roles?",
+     "top5": [
+      "Disparo_Massa_Cego",
+      "Regra_80_20_Senioridade",
+      "Sim_20261218_Jobgether_Backend_Senior",
+      "Zaedro_Orquestrador",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "mrr": 0.5,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [
+      "Sim_20261218_Jobgether_Backend_Senior",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 5051,
+      "relevancia": 0.0667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior",
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "en04",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "hidden white text in my resume",
+     "top5": [
+      "Prompt_Injection_CV",
+      "Evidencia_USENIX_Prompt_Injection",
+      "Evidencia_InHire_Cielo",
+      "Filtro_Anti_Armadilha_IA",
+      "Bug_Mascara_Monetaria"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 11,
+      "tokens": 3508,
+      "relevancia": 0.1818,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Qualidade_Testes_IA",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "en05",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "how long does a recruiter spend reading a resume?",
+     "top5": [
+      "00_Plano_Evolucao_Zaedro_Brain",
+      "core"
+     ],
+     "mrr": 0.0,
+     "hub_intrusos_top5": [
+      "00_Plano_Evolucao_Zaedro_Brain"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "pacote": {
+      "docs": 4,
+      "tokens": 1256,
+      "relevancia": 0.0,
+      "recall_essenciais": 0.0,
+      "hub_intrusos": [
+       "00_Plano_Evolucao_Zaedro_Brain",
+       "Game_Dev_Godot"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "en06",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "do ATS systems automatically reject candidates?",
+     "top5": [
+      "ATS_Triagem_Humana",
+      "Evidencia_Greenhouse_ATS",
+      "Campanha_Vagas_ATS",
+      "Comunidade_Funil_Vagas",
+      "InHire_Ordenacao_IA"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Funil_Vagas"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4936,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "en07",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "referral conversion rate versus cold applications",
+     "top5": [
+      "Referrals_Multiplicador_10x",
+      "Evidencia_Ashby_Funil_Volume",
+      "Entrevistas_Carreira",
+      "Abordagem_InMail_Cirurgica",
+      "Campanha_Vagas_ATS"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Entrevistas_Carreira"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 11,
+      "tokens": 3827,
+      "relevancia": 0.1818,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Entrevistas_Carreira"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027",
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "en08",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "how to prepare for a live coding interview",
+     "top5": [
+      "Live_Coding_Metodo",
+      "Entrevistas_Carreira",
+      "Defender_Decisoes_Era_IA",
+      "Evidencia_LearningCollider_30s",
+      "Comunidade_Entrevistas_STARR"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Entrevistas_STARR"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 7,
+      "tokens": 2038,
+      "relevancia": 0.2857,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "en09",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "stories for a behavioral interview",
+     "top5": [
+      "Evidencia_LearningCollider_30s"
+     ],
+     "mrr": 0.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "pacote": {
+      "docs": 4,
+      "tokens": 1116,
+      "relevancia": 0.25,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "en10",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "apply within the first 24 hours of a job posting",
+     "top5": [
+      "Timing_Primeiras_24h",
+      "Disparo_Massa_Cego",
+      "Priorizar_Vagas_Recentes_25h",
+      "Protocolo_Salarial_Blindado",
+      "Bug_Mascara_Monetaria"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 5133,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Game_Dev_Godot",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior",
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "en11",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "missing the required tech stack like Go or .NET",
+     "top5": [
+      "Zero_Match_Stack",
+      "Vaga_Excepcional_LEVTY",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027",
+      "Feedback_LEVTY_Confirmacao_Ativa",
+      "Campanha_Emprego"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Campanha_Emprego"
+     ],
+     "sim_intrusos_top5": [
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4985,
+      "relevancia": 0.0667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Entrevistas_Carreira",
+       "Qualidade_Testes_IA"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "en12",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "project with 384 automated tests",
+     "top5": [
+      "Projeto_AgroTracer",
+      "Qualidade_Testes_IA",
+      "Projeto_Atakan",
+      "Contexto_Joao_Vitor",
+      "Comunidade_Game_Dev_Kaedro"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Game_Dev_Kaedro"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4677,
+      "relevancia": 0.1333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java",
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    },
+    {
+     "id": "en13",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "game development with Godot",
+     "top5": [
+      "Game_Dev_Godot",
+      "Projeto_Atakan",
+      "Comunidade_Game_Dev_Kaedro",
+      "core",
+      "00_Plano_Evolucao_Zaedro_Brain"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Game_Dev_Kaedro",
+      "00_Plano_Evolucao_Zaedro_Brain"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 6,
+      "tokens": 1858,
+      "relevancia": 0.3333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "00_Plano_Evolucao_Zaedro_Brain"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "en14",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "currency mask bug in the salary field",
+     "top5": [
+      "Bug_Mascara_Monetaria",
+      "ATS_Triagem_Humana",
+      "Comunidade_Funil_Vagas",
+      "Evidencia_Greenhouse_ATS",
+      "Protocolo_Salarial_Blindado"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Funil_Vagas"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 6,
+      "tokens": 2436,
+      "relevancia": 0.3333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "en15",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "LinkedIn InMail message to recruiters",
+     "top5": [
+      "Abordagem_InMail_Cirurgica",
+      "Referrals_Multiplicador_10x",
+      "core",
+      "Feedback_Demo_EmpresaDelta_recusa",
+      "Disparo_Massa_Cego"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 9,
+      "tokens": 2623,
+      "relevancia": 0.1111,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Campanha_Emprego",
+       "Entrevistas_Carreira"
+      ],
+      "sim_intrusos": []
+     }
+    },
+    {
+     "id": "en16",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "title inflation on a resume, CEO or founder",
+     "top5": [
+      "Inflacao_Titulos_Escopo"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 3,
+      "tokens": 1046,
+      "relevancia": 0.3333,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "en17",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "what are Zaedro's autonomy limits?",
+     "top5": [
+      "core",
+      "Disparo_Massa_Cego",
+      "00_Plano_Evolucao_Zaedro_Brain",
+      "Zaedro_Orquestrador",
+      "Obsidian_Segundo_Cerebro"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "00_Plano_Evolucao_Zaedro_Brain"
+     ],
+     "sim_intrusos_top5": [],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 14,
+      "tokens": 4430,
+      "relevancia": 0.0714,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "00_Plano_Evolucao_Zaedro_Brain",
+       "Game_Dev_Godot",
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_Jobgether_Backend_Senior"
+      ]
+     }
+    },
+    {
+     "id": "en18",
+     "lang": "en",
+     "tags": [
+      "en"
+     ],
+     "query": "clinic management system with Java microservices",
+     "top5": [
+      "Projeto_Aura_Clinic",
+      "Comunidade_Engenharia_Qualidade",
+      "Contexto_Joao_Vitor",
+      "Sim_20261218_LEVTY_Trainee_Tech_2027",
+      "core"
+     ],
+     "mrr": 1.0,
+     "hub_intrusos_top5": [
+      "Comunidade_Engenharia_Qualidade"
+     ],
+     "sim_intrusos_top5": [
+      "Sim_20261218_LEVTY_Trainee_Tech_2027"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "pacote": {
+      "docs": 15,
+      "tokens": 4453,
+      "relevancia": 0.0667,
+      "recall_essenciais": 1.0,
+      "hub_intrusos": [
+       "Engenharia_Backend_Java",
+       "Campanha_Emprego"
+      ],
+      "sim_intrusos": [
+       "Sim_20261218_LEVTY_Trainee_Tech_2027"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "n_perguntas": 94,
+ "vault_signature": "f51b6fa230fc7d0923d63e984ea6aceab4dba2d0fb92643784969ec00f5c5c1d"
+}

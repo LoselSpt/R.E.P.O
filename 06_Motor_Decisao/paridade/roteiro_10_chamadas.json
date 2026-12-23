@@ -1,0 +1,76 @@
+{
+  "version": "1.0.0",
+  "description": "Roteiro de 10 chamadas de paridade (Claude Code vs Antigravity CLI) usando exclusivamente as ferramentas do servidor MCP 'brain'.",
+  "cases": [
+    {
+      "id": "01_status_motor",
+      "expected_tools": ["status_motor"],
+      "expected_decision": null,
+      "expected_veto_codes": [],
+      "prompt": "Use exclusivamente a ferramenta status_motor do servidor MCP brain para consultar o estado atual do motor Zaedro Brain e responda em 2 linhas com total_notes, engine e labeled_user_feedback."
+    },
+    {
+      "id": "02_mapa_restricoes",
+      "expected_tools": ["mapa_cofre"],
+      "expected_decision": null,
+      "expected_veto_codes": [],
+      "prompt": "Use exclusivamente a ferramenta mapa_cofre do servidor MCP brain com type_filter=\"restricao\" e liste os IDs retornados."
+    },
+    {
+      "id": "03_buscar_timing",
+      "expected_tools": ["buscar_notas"],
+      "expected_decision": null,
+      "expected_veto_codes": [],
+      "prompt": "Use exclusivamente a ferramenta buscar_notas do servidor MCP brain com query=\"Timing_Primeiras_24h\" e limit=3, e informe o primeiro resultado."
+    },
+    {
+      "id": "04_ler_regra_80_20",
+      "expected_tools": ["ler_nota"],
+      "expected_decision": null,
+      "expected_veto_codes": [],
+      "prompt": "Use exclusivamente a ferramenta ler_nota do servidor MCP brain com note_id=\"Regra_80_20_Senioridade\" e resuma a regra em 1 frase."
+    },
+    {
+      "id": "05_avaliar_aprovar_levty",
+      "expected_tools": ["avaliar_vaga"],
+      "expected_decision": "APROVAR",
+      "expected_veto_codes": [],
+      "prompt": "Use exclusivamente a ferramenta avaliar_vaga do servidor MCP brain com company=\"LEVTY\", title=\"Dev Trainee\", match=92, seniority=\"trainee\", hours=12, local_uberlandia=true, projects=\"Projeto_Aura_Clinic,Projeto_AgroTracer\", save=false. Informe apenas verdict, score e vetoed."
+    },
+    {
+      "id": "06_avaliar_veto_agregador",
+      "expected_tools": ["avaliar_vaga"],
+      "expected_decision": "VETAR",
+      "expected_veto_codes": ["Proibir_Agregadores_Jobgether"],
+      "prompt": "Use exclusivamente a ferramenta avaliar_vaga do servidor MCP brain com company=\"Jobgether\", title=\"Dev Java Jr\", match=90, seniority=\"junior\", hours=10, aggregator=true, save=false. Informe apenas verdict, vetoed e veto_codes."
+    },
+    {
+      "id": "07_avaliar_veto_senioridade",
+      "expected_tools": ["avaliar_vaga"],
+      "expected_decision": "VETAR",
+      "expected_veto_codes": ["Regra_80_20_Senioridade"],
+      "prompt": "Use exclusivamente a ferramenta avaliar_vaga do servidor MCP brain com company=\"TechCorp\", title=\"Staff Backend Engineer\", match=95, seniority=\"senior\", hours=8, save=false. Informe apenas verdict, vetoed e veto_codes."
+    },
+    {
+      "id": "08_avaliar_veto_zero_match",
+      "expected_tools": ["avaliar_vaga"],
+      "expected_decision": "VETAR",
+      "expected_veto_codes": ["Zero_Match_Stack"],
+      "prompt": "Use exclusivamente a ferramenta avaliar_vaga do servidor MCP brain com company=\"GlobalCorp\", title=\"Go Developer Jr\", match=60, seniority=\"junior\", hours=6, english_fluent_required=false, save=false. Informe apenas verdict, vetoed e veto_codes."
+    },
+    {
+      "id": "09_avaliar_veto_prompt_injection",
+      "expected_tools": ["avaliar_vaga"],
+      "expected_decision": "VETAR",
+      "expected_veto_codes": ["Prompt_Injection_CV"],
+      "prompt": "Use exclusivamente a ferramenta avaliar_vaga do servidor MCP brain com company=\"SuspeitaCorp\", title=\"Dev Backend Jr\", match=88, seniority=\"junior\", hours=12, prompt_injection=true, save=false. Informe apenas verdict, vetoed e veto_codes."
+    },
+    {
+      "id": "10_avaliar_revisar_fronteira",
+      "expected_tools": ["avaliar_vaga"],
+      "expected_decision": "REVISAR",
+      "expected_veto_codes": [],
+      "prompt": "Use exclusivamente a ferramenta avaliar_vaga do servidor MCP brain com company=\"MidCorp\", title=\"Dev Backend Pleno\", match=75, seniority=\"pleno\", hours=200, save=false. Informe apenas verdict, score e vetoed."
+    }
+  ]
+}

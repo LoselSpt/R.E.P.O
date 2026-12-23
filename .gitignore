@@ -1,0 +1,28 @@
+# Python / testes
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.tmp_*/
+.venv/
+
+# Obsidian estado local de janela
+.obsidian/workspace*.json
+
+# Backups e temporarios
+*.bak-*
+*.tmp
+
+# Indices e logs locais
+*.db
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.log
+*.jsonl
+
+# Rotinas autonomas (Fase 8): estado local, travas e kill switch
+.zaedro_rotinas/
+/STOP
+
+# XML do Agendador gerado por rotinas/agendador.py (derivado, contém o usuário do Windows)
+06_Motor_Decisao/rotinas/agendador/

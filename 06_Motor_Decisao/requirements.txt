@@ -1,0 +1,5 @@
+# Dependencias minimas com versao fixa para o motor Zaedro Brain e servidor MCP brain (Fase 5)
+mcp==1.30.0
+numpy==2.5.5
+scikit-learn==1.9.1
+pytest==9.1.1

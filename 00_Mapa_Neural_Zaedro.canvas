@@ -1,0 +1,348 @@
+{
+  "nodes": [
+    {
+      "id": "card_header",
+      "type": "text",
+      "text": "# 🧠 ZAEDRO BRAIN — Arquitetura Visual da Rede de Decisão\n\n**Fluxo da esquerda para a direita** espelhando **49 nós reais em 10 camadas** (com as mesmas cores do **Graph View**):\n\n🔵 **1. Entrada** (Domínios + Portfólio) ➜ 🟢 **2. Skills Ativas** ➜ 🟡 **3. Sinais Positivos (+)** ➜ 🔴 **4. Vetos (-)** ➜ 🟠 **5. Decisões & Motor** ➜ ⚪ **6. Simulações** ➜ 🩷 **7. Feedback**\n\n💡 *Clique em qualquer link azul (ou passe o mouse com Ctrl) para abrir a nota real.* · **Painel Completo:** [[00_Dashboard_Zaedro|00 — Dashboard Vivo do Zaedro]] · **Plano v2:** [[00_Plano_Evolucao_Zaedro_Brain|Plano de Evolução]] · **Persona:** [[core|Persona Zaedro]]",
+      "x": 0,
+      "y": 0,
+      "width": 2300,
+      "height": 260,
+      "color": "#a855f7"
+    },
+    {
+      "id": "card_formula",
+      "type": "text",
+      "text": "## 📐 Como o Motor v2 Decide (`zaedro_brain.py`)\n\n**Camada 1:** Hard Vetos determinísticos · **Camada 2:** `sigmoid(bias + Σ peso × confiança)` + Thompson Sampling (< 30 feedbacks) ou **LR L2 + Platt** (≥ 30)\n\n- 🟢 **APROVAR** — score amostrado `≥ 65%` e zero vetos\n- 🟡 **REVISAR** — score amostrado `< 65%` (análise manual)\n- 🔴 **VETAR** — **qualquer Hard Veto disparado** (score limitado a `15%`)",
+      "x": 2435,
+      "y": 0,
+      "width": 1105,
+      "height": 260,
+      "color": "#a855f7"
+    },
+    {
+      "id": "grp_entrada",
+      "type": "group",
+      "label": "CAMADA 1 — Entrada (Domínios & Portfólio)",
+      "x": 0,
+      "y": 350,
+      "width": 600,
+      "height": 1085,
+      "color": "#3b7ff6"
+    },
+    {
+      "id": "card_dominios",
+      "type": "text",
+      "text": "### 🔵 Domínios de Atuação (5)\n\n*Define o contexto do problema atual*\n\n| Nó | Peso | Conf. |\n|---|---:|---:|\n| [[Campanha_Emprego\\|Campanha de Emprego Tech]] | `+1.00` | `100%` |\n| [[Engenharia_Backend_Java\\|Engenharia Back-end & Arquitetura]] | `+1.00` | `100%` |\n| [[Entrevistas_Carreira\\|Entrevistas Técnicas & Comportamentais]] | `+0.95` | `100%` |\n| [[Qualidade_Testes_IA\\|QA, Testes Automatizados & IA Aplicada]] | `+0.90` | `100%` |\n| [[Game_Dev_Godot\\|Game Dev com Godot 4.x (Kaedro)]] | `+0.70` | `80%` |",
+      "x": 28,
+      "y": 406,
+      "width": 544,
+      "height": 384,
+      "color": "#3b7ff6"
+    },
+    {
+      "id": "card_projetos",
+      "type": "text",
+      "text": "### 💠 Portfólio Real (Provas) (4)\n\n*Evidência técnica que eleva o score na triagem*\n\n| Nó | Peso | Conf. |\n|---|---:|---:|\n| [[Projeto_AgroTracer\\|AgroTracer (Python / FastAPI…)]] | `+1.00` | `100%` |\n| [[Projeto_Aura_Clinic\\|Aura Clinic (Java 17 / Spring Boot…)]] | `+0.95` | `100%` |\n| [[Projeto_HealthWay\\|HealthWay (Java / MySQL / Engenharia…)]] | `+0.85` | `100%` |\n| [[Projeto_Atakan\\|Project-Atakan (Bruma & Vazio…)]] | `+0.70` | `80%` |",
+      "x": 28,
+      "y": 814,
+      "width": 544,
+      "height": 344,
+      "color": "#6366f1"
+    },
+    {
+      "id": "card_entrada_info",
+      "type": "text",
+      "text": "### 🧭 Como um Caso Entra na Rede\n\n1. O problema entra por um **Domínio** (ex.: vaga, entrevista ou código).\n2. Projetos reais do **Portfólio** injetam prova concreta (`+peso`) em vez de texto genérico.\n3. O contexto ativa automaticamente as **Skills** da Camada 2.",
+      "x": 28,
+      "y": 1182,
+      "width": 544,
+      "height": 225,
+      "color": "#3b7ff6"
+    },
+    {
+      "id": "grp_skills",
+      "type": "group",
+      "label": "CAMADA 2 — Skills Ativas",
+      "x": 735,
+      "y": 350,
+      "width": 600,
+      "height": 1085,
+      "color": "#22c55e"
+    },
+    {
+      "id": "card_skills",
+      "type": "text",
+      "text": "### 🟢 Skills Operacionais (6)\n\n*Playbooks carregados pelo Zaedro por cenário*\n\n| Nó | Peso | Conf. |\n|---|---:|---:|\n| [[Campanha_Vagas_ATS\\|Campanha de Vagas & Currículos ATS]] | `+1.00` | `98%` |\n| [[Contexto_Joao_Vitor\\|Contexto João Vitor (Losel)]] | `+1.00` | `100%` |\n| [[Zaedro_Orquestrador\\|Zaedro (Subagente Técnico Sênior)]] | `+1.00` | `100%` |\n| [[Filtro_Anti_Armadilha_IA\\|Filtro Anti-Armadilha de IA]] | `+0.95` | `100%` |\n| [[Obsidian_Segundo_Cerebro\\|Obsidian Segundo Cérebro (PARA + CODE)]] | `+0.90` | `100%` |\n| [[Otimizacao_Diff_Tokens\\|Otimização de Diff & Tokens]] | `+0.90` | `100%` |",
+      "x": 763,
+      "y": 406,
+      "width": 544,
+      "height": 424,
+      "color": "#22c55e"
+    },
+    {
+      "id": "card_skills_info",
+      "type": "text",
+      "text": "### ⚡ Roteamento por Missão\n\n- **Vagas & CV:** ativa triagem ATS, janela ≤25h e regras salariais.\n- **Segurança:** bloqueia prompt injection e armadilhas ocultas.\n- **Código & Git:** mantém diffs cirúrgicos e zero regressões.\n- **Perfil:** preserva stack real (Java 17, Spring Boot 3, Python, SQL).",
+      "x": 763,
+      "y": 854,
+      "width": 544,
+      "height": 309,
+      "color": "#22c55e"
+    },
+    {
+      "id": "grp_positivos",
+      "type": "group",
+      "label": "CAMADA 3 — Sinais Positivos (+)",
+      "x": 1470,
+      "y": 350,
+      "width": 600,
+      "height": 1085,
+      "color": "#eab308"
+    },
+    {
+      "id": "card_evidencias",
+      "type": "text",
+      "text": "### 🔷 Evidências & Fontes Primárias (6)\n\n*Dados reais que sustentam os pesos positivos*\n\n| Nó | Peso | Conf. |\n|---|---:|---:|\n| [[Evidencia_Campanha_120_Candidaturas\\|Calibração Empírica da Campanha…]] | `+1.00` | `98%` |\n| [[Evidencia_Ashby_Funil_Volume\\|Relatórios Ashby (14M–109M Candidaturas)]] | `+0.98` | `98%` |\n| [[Evidencia_Greenhouse_ATS\\|Greenhouse Official (+7.500 Clientes)…]] | `+0.95` | `98%` |\n| [[Evidencia_USENIX_Prompt_Injection\\|Estudo USENIX Security 2026…]] | `+0.95` | `100%` |\n| [[Evidencia_InHire_Cielo\\|Case InHire / Cielo…]] | `+0.90` | `92%` |\n| [[Evidencia_LearningCollider_30s\\|Estudo Learning Collider…]] | `+0.90` | `95%` |",
+      "x": 1498,
+      "y": 406,
+      "width": 544,
+      "height": 424,
+      "color": "#06b6d4"
+    },
+    {
+      "id": "card_aprendizados",
+      "type": "text",
+      "text": "### 🟡 Aprendizados Validados (9)\n\n*Neurônios excitatórios (weight > 0)*\n\n| Nó | Peso | Conf. |\n|---|---:|---:|\n| [[Referrals_Multiplicador_10x\\|Indicações Convertem 40% vs. 3,6–4,7% no…]] | `+0.95` | `98%` |\n| [[Defender_Decisoes_Era_IA\\|Na Era da IA, o Filtro é Defender…]] | `+0.90` | `93%` |\n| [[Live_Coding_Metodo\\|Protocolo de 5 Passos em Live Coding…]] | `+0.90` | `97%` |\n| [[Timing_Primeiras_24h\\|Janela Inicial (24–25h) Multiplica…]] | `+0.90` | `95%` |\n| [[ATS_Triagem_Humana\\|ATS Não Rejeita 75% por Robô…]] | `+0.85` | `98%` |\n| [[Formula_XYZ_30_Segundos\\|Regra dos 30 Segundos + Fórmula XYZ do…]] | `+0.85` | `95%` |\n| [[Historias_STARR\\|Selecionar 3–5 Histórias Fortes com STAR…]] | `+0.85` | `95%` |\n| [[InHire_Ordenacao_IA\\|InHire Usa Agente de IA para Ordenação…]] | `+0.85` | `92%` |\n| [[Stack_Nitida_E_Deploy\\|Stack Nítida + Deploy Real Vence…]] | `+0.85` | `92%` |",
+      "x": 1498,
+      "y": 854,
+      "width": 544,
+      "height": 553,
+      "color": "#eab308"
+    },
+    {
+      "id": "grp_vetos",
+      "type": "group",
+      "label": "CAMADA 4 — Neurônios de Veto (-)",
+      "x": 2205,
+      "y": 350,
+      "width": 600,
+      "height": 1085,
+      "color": "#ef4444"
+    },
+    {
+      "id": "card_restricoes",
+      "type": "text",
+      "text": "### 🔴 Restrições / Neurônios de Veto (5)\n\n*Neurônios inibitórios (weight < 0)*\n\n| Nó | Peso | Conf. |\n|---|---:|---:|\n| [[Prompt_Injection_CV\\|Texto Branco Invisível / Prompt…]] | `-1.00` | `100%` |\n| [[Zero_Match_Stack\\|Zero-Match de Stack Obrigatória]] | `-1.00` | `99%` |\n| [[Disparo_Massa_Cego\\|Disparo em Massa Cego / Agregadores]] | `-0.95` | `97%` |\n| [[Bug_Mascara_Monetaria\\|Bug de Máscara Monetária…]] | `-0.90` | `99%` |\n| [[Inflacao_Titulos_Escopo\\|Inflação de Títulos ou Escopo Artificial]] | `-0.90` | `95%` |",
+      "x": 2233,
+      "y": 406,
+      "width": 544,
+      "height": 384,
+      "color": "#ef4444"
+    },
+    {
+      "id": "card_hard_vetos",
+      "type": "text",
+      "text": "### 🛡️ Camada 1 — Hard Vetos (Bloqueio Imediato)\n\nDeterminísticos e **separados do modelo** (Regra 15 do Google). Qualquer um ➜ **🔴 VETAR**:\n\n1. **Agregador proibido** (Jobgether, Lensa, TieTalent, Remote Hunter)\n2. **Match técnico < 75%** ou **inglês fluente eliminatório** (Zero-Match)\n3. **Senioridade Sênior/Lead/Staff** (Regra 80/20)\n4. **Prompt injection / texto oculto** no processo",
+      "x": 2233,
+      "y": 814,
+      "width": 544,
+      "height": 364,
+      "color": "#ef4444"
+    },
+    {
+      "id": "grp_decisoes",
+      "type": "group",
+      "label": "CAMADA 5 — Decisões & Motor",
+      "x": 2940,
+      "y": 350,
+      "width": 600,
+      "height": 1085,
+      "color": "#f97316"
+    },
+    {
+      "id": "card_decisoes",
+      "type": "text",
+      "text": "### 🟠 Políticas & Decisões Ativas (6)\n\n*Regras operacionais derivadas das evidências*\n\n| Nó | Peso | Status |\n|---|---:|---|\n| [[Proibir_Agregadores_Jobgether\\|Proibir Agregadores…]] | `+1.00` | `aceita` |\n| [[Vaga_Excepcional_LEVTY\\|Vaga EXCEPCIONAL: LEVTY Trainee Tech…]] | `+1.00` | `ativa` |\n| [[Protocolo_Salarial_Blindado\\|Protocolo Salarial Blindado]] | `+0.95` | `aceita` |\n| [[Priorizar_Vagas_Recentes_25h\\|Priorizar Vagas Recentes (≤25h)]] | `+0.90` | `aceita` |\n| [[Regra_80_20_Senioridade\\|Distribuição 80/20 de Senioridade]] | `+0.90` | `aceita` |\n| [[Abordagem_InMail_Cirurgica\\|Mensagens LinkedIn Premium Cirúrgicas]] | `+0.85` | `aceita` |",
+      "x": 2968,
+      "y": 406,
+      "width": 544,
+      "height": 424,
+      "color": "#f97316"
+    },
+    {
+      "id": "card_motor_cli",
+      "type": "text",
+      "text": "### ⚙️ Motor Decisório (`06_Motor_Decisao`)\n\n- `evaluate-job` — vetos + score v2, salva `propensity` e `feature_vector`\n- `--explain-graph` — Canvas focal `Sim_Explicada_<vaga>.canvas`\n- `log-feedback` — **recalibra pesos YAML** e grava exemplo rotulado\n- `sync-dashboard` — Dashboard, Comunidades e este Canvas\n\n💡 *Este Canvas é regenerado automaticamente por esses comandos.*",
+      "x": 2968,
+      "y": 854,
+      "width": 544,
+      "height": 344,
+      "color": "#f97316"
+    },
+    {
+      "id": "grp_legenda",
+      "type": "group",
+      "label": "LEGENDA — Cores do Graph View",
+      "x": 0,
+      "y": 1585,
+      "width": 600,
+      "height": 757,
+      "color": "#a855f7"
+    },
+    {
+      "id": "card_legenda",
+      "type": "text",
+      "text": "### 🎨 Legenda das 10 Camadas\n\n- 🟣 **Hub / Dashboard** (`#hub`)\n- 🔵 **Domínios** (`#dominio`) · 💠 **Projetos** (`#projeto`)\n- 🟢 **Skills Ativas** (`#skill`)\n- 🔷 **Evidências** (`#evidencia`) · 🟡 **Aprendizados** (`#aprendizado`)\n- 🔴 **Restrições / Veto** (`#restricao`)\n- 🟠 **Decisões / Regras** (`#decisao`)\n- ⚪ **Simulações** (`#simulacao`) · 🩷 **Feedback** (`#feedback`)\n- 🧩 **Comunidades** (`#comunidade`)",
+      "x": 28,
+      "y": 1641,
+      "width": 544,
+      "height": 305,
+      "color": "#a855f7"
+    },
+    {
+      "id": "card_comunidades",
+      "type": "text",
+      "text": "### 🧩 Comunidades (GraphRAG leve) (4)\n\n*Sumários sintetizados por cluster*\n\n| Nó | Peso | Conf. |\n|---|---:|---:|\n| [[Comunidade_Entrevistas_STARR\\|Entrevistas & STARR]] | `+0.89` | `98%` |\n| [[Comunidade_Engenharia_Qualidade\\|Engenharia & Qualidade]] | `+0.77` | `99%` |\n| [[Comunidade_Game_Dev_Kaedro\\|Game Dev / Kaedro]] | `+0.70` | `80%` |\n| [[Comunidade_Funil_Vagas\\|Funil de Vagas]] | `+0.47` | `96%` |",
+      "x": 28,
+      "y": 1970,
+      "width": 544,
+      "height": 344,
+      "color": "#14b8a6"
+    },
+    {
+      "id": "grp_feedback",
+      "type": "group",
+      "label": "CAMADA 7 — Retroalimentação (log-feedback)",
+      "x": 735,
+      "y": 1585,
+      "width": 1335,
+      "height": 757,
+      "color": "#ec4899"
+    },
+    {
+      "id": "card_feedback_table",
+      "type": "text",
+      "text": "### 🩷 Feedbacks Reais Registrados (2)\n\n*Resultados reais de candidaturas*\n\n| Nó | Peso | Status |\n|---|---:|---|\n| [[Feedback_LEVTY_Confirmacao_Ativa\\|LEVTY · Trainee Tech 2027]] | `+0.70` | `registrado` |\n| [[Feedback_Agregadores_Zero_Retorno\\|Agregadores (Jobgether/Lensa)…]] | `-0.80` | `registrado` |",
+      "x": 763,
+      "y": 1641,
+      "width": 680,
+      "height": 328,
+      "color": "#ec4899"
+    },
+    {
+      "id": "card_feedback_loop",
+      "type": "text",
+      "text": "### 🔄 Como o Loop Recalibra a Rede\n\n- **Entrevista / Oferta:** aumenta `weight` e `confidence` dos neurônios positivos ativados.\n- **Recusa / Sem resposta:** reduz pesos positivos e reforça neurônios de veto.\n- **Efeito imediato:** o próximo `evaluate-job` já lê os pesos novos no YAML.",
+      "x": 1467,
+      "y": 1641,
+      "width": 575,
+      "height": 309,
+      "color": "#ec4899"
+    },
+    {
+      "id": "grp_simulacoes",
+      "type": "group",
+      "label": "CAMADA 6 — Na Prática: Simulações Reais (evaluate-job)",
+      "x": 2205,
+      "y": 1585,
+      "width": 1335,
+      "height": 757,
+      "color": "#94a3b8"
+    },
+    {
+      "id": "card_sim_Sim_20261218_LEVTY_Trainee_Tech_2027",
+      "type": "text",
+      "text": "### 🟢 APROVAR · `96.6%`\n\n**Vaga:** [[Sim_20261218_LEVTY_Trainee_Tech_2027|LEVTY · Trainee Tech 2027]]\n\n**Principais neurônios disparados:**\n- [[Stack_Nitida_E_Deploy|Stack Nítida + Deploy Real Vence…]]\n- [[Timing_Primeiras_24h|Janela Inicial (24–25h) Multiplica…]]\n- [[Regra_80_20_Senioridade|Distribuição 80/20 de Senioridade]]\n- [[Vaga_Excepcional_LEVTY|Vaga EXCEPCIONAL: LEVTY Trainee Tech…]]",
+      "x": 2233,
+      "y": 1641,
+      "width": 627,
+      "height": 359,
+      "color": "#22c55e"
+    },
+    {
+      "id": "card_sim_Sim_20261218_Jobgether_Backend_Senior",
+      "type": "text",
+      "text": "### 🔴 VETAR · `0.2%`\n\n**Vaga:** [[Sim_20261218_Jobgether_Backend_Senior|Jobgether · Backend Senior]]\n\n**Principais neurônios disparados:**\n- [[Disparo_Massa_Cego|Disparo em Massa Cego / Agregadores]]\n- [[Proibir_Agregadores_Jobgether|Proibir Agregadores…]]\n- [[Zero_Match_Stack|Zero-Match de Stack Obrigatória]]\n- [[Inflacao_Titulos_Escopo|Inflação de Títulos ou Escopo Artificial]]",
+      "x": 2884,
+      "y": 1641,
+      "width": 627,
+      "height": 359,
+      "color": "#ef4444"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_header_formula",
+      "fromNode": "card_header",
+      "fromSide": "right",
+      "toNode": "card_formula",
+      "toSide": "left",
+      "color": "#a855f7",
+      "label": "Fórmula"
+    },
+    {
+      "id": "edge_grp_entrada_grp_skills",
+      "fromNode": "grp_entrada",
+      "fromSide": "right",
+      "toNode": "grp_skills",
+      "toSide": "left",
+      "color": "#22c55e",
+      "label": "Ativa Skills"
+    },
+    {
+      "id": "edge_grp_skills_grp_positivos",
+      "fromNode": "grp_skills",
+      "fromSide": "right",
+      "toNode": "grp_positivos",
+      "toSide": "left",
+      "color": "#eab308",
+      "label": "Pesos (+)"
+    },
+    {
+      "id": "edge_grp_positivos_grp_vetos",
+      "fromNode": "grp_positivos",
+      "fromSide": "right",
+      "toNode": "grp_vetos",
+      "toSide": "left",
+      "color": "#ef4444",
+      "label": "Filtra (-)"
+    },
+    {
+      "id": "edge_grp_vetos_grp_decisoes",
+      "fromNode": "grp_vetos",
+      "fromSide": "right",
+      "toNode": "grp_decisoes",
+      "toSide": "left",
+      "color": "#f97316",
+      "label": "Sigmoide"
+    },
+    {
+      "id": "edge_decisoes_simulacoes",
+      "fromNode": "grp_decisoes",
+      "fromSide": "bottom",
+      "toNode": "grp_simulacoes",
+      "toSide": "top",
+      "color": "#f97316",
+      "label": "evaluate-job gera simulação"
+    },
+    {
+      "id": "edge_simulacoes_feedback",
+      "fromNode": "grp_simulacoes",
+      "fromSide": "left",
+      "toNode": "grp_feedback",
+      "toSide": "right",
+      "color": "#ec4899",
+      "label": "Resultado real"
+    },
+    {
+      "id": "edge_feedback_positivos",
+      "fromNode": "grp_feedback",
+      "fromSide": "top",
+      "toNode": "grp_positivos",
+      "toSide": "bottom",
+      "color": "#ec4899",
+      "label": "log-feedback recalibra pesos no YAML"
+    }
+  ]
+}
