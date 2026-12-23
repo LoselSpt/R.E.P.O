@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  pytest:
+    name: Pytest (Zaedro Brain / R.E.P.O)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: 06_Motor_Decisao/requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r 06_Motor_Decisao/requirements.txt
+
+      - name: Run test suite
+        env:
+          ZAEDRO_VAULT: ${{ github.workspace }}
+        working-directory: 06_Motor_Decisao
+        run: pytest -q

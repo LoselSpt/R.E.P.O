@@ -2,6 +2,7 @@
 
 > **Recurrent Episodic Policy Orchestrator** · Motor cognitivo local, grafo de conhecimento neural em Markdown/Obsidian, compilador de contexto FTS5 e servidor MCP para agentes técnicos autônomos.
 
+[![CI](https://github.com/LoselSpt/R.E.P.O/actions/workflows/ci.yml/badge.svg)](https://github.com/LoselSpt/R.E.P.O/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-111827)
 ![SQLite FTS5](https://img.shields.io/badge/SQLite-FTS5%20%2B%20BM25-003B57?logo=sqlite&logoColor=white)
@@ -19,6 +20,14 @@ O nome **R.E.P.O** traduz a arquitetura inspirada em redes neurais recorrentes e
 - **O — Orquestrada (*Orchestrator*):** servidor **MCP (`brain`)**, compilador de contexto com orçamento estrito de tokens, gerador de adaptadores multi-cliente (Claude Code e Antigravity CLI) e rotinas autônomas agendáveis com limites rígidos de autonomia e *kill switch*.
 
 > **Nota de privacidade:** Este repositório é a versão pública de portfólio/demonstração. Todos os e-mails, caminhos locais, histórico real de candidaturas, logs de execução e dados sensíveis foram censurados ou substituídos por registros fictícios gerados por `06_Motor_Decisao/seed_vault.py`. O cofre pessoal permanece estritamente local.
+
+---
+
+## Mapa Neural (Obsidian Canvas)
+
+Visualização topológica gerada automaticamente por `06_Motor_Decisao/build_canvas.py` a partir do grafo sanitizado (`00_Mapa_Neural_Zaedro.canvas`), espelhando as 7 camadas da rede, os neurônios de veto, as simulações e o ciclo de retroalimentação:
+
+![Mapa Neural R.E.P.O (Obsidian Canvas)](docs/mapa_neural_canvas.png)
 
 ---
 
